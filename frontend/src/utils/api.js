@@ -1,4 +1,8 @@
-const BASE_URL = '/api';
+// In development, Vite proxies /api -> localhost:5000
+// In production (Vercel), VITE_BACKEND_URL points to the Render backend
+const BASE_URL = import.meta.env.VITE_BACKEND_URL
+  ? `${import.meta.env.VITE_BACKEND_URL}/api`
+  : '/api';
 
 export const apiCall = async (endpoint, method = 'GET', body = null) => {
   const token = localStorage.getItem('ecotrack_token');

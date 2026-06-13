@@ -12,5 +12,9 @@ export default defineConfig({
         changeOrigin: true
       }
     }
+  },
+  define: {
+    // Expose env variables to the frontend build
+    __BACKEND_URL__: JSON.stringify(process.env.VITE_BACKEND_URL || '')
   }
 });
