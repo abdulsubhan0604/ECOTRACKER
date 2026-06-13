@@ -1,0 +1,16 @@
+{
+  "short_name": "EcoTrack AI",
+  "name": "EcoTrack AI - Carbon Footprint Tracker",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2322c55e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.25a15.5 15.5 0 0 0-10 15c0 3.5 3 4.5 6 4.5a8.5 8.5 0 0 0 8.5-8.5v-11Z'%3E%3C/path%3E%3Cpath d='M12 2.25c2.9 0 6.1 1.7 8.2 4.4a1 1 0 0 1 .1 1v4.8a8.5 8.5 0 0 1-8.3 8.3'%3E%3C/path%3E%3C/svg%3E",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0b132b",
+  "theme_color": "#22c55e",
+  "display": "standalone",
+  "orientation": "portrait"
+}
